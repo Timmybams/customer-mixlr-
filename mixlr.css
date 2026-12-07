@@ -1,0 +1,527 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: white;
+}
+
+header nav{
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+.logo{
+    height: 50px;
+}
+
+.nav-ul{
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    position: relative;
+}
+
+.nav-ul li{
+    list-style-type: none;
+}
+
+.nav-ul li> a{
+    text-decoration: none;
+    color: black;
+    transition: .2s all;
+}
+
+.cus .form{
+    color: #ed1c24;
+}
+
+.nav-ul li> a:hover{
+    color: #ed1c24;
+}
+
+.get-started{
+    border: 1px solid;
+    background-color: #ed1c24;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 5px 16px 5px 7px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bi-plus-circle{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.get-started:hover{
+    opacity: 0.8;
+}
+
+.dropdown{
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0px 0px 0.8px 0.3px;
+    padding: 15px;
+    margin-top: 3px;
+    border-radius: 10px;
+    position: absolute;
+    background-color: white;
+}
+
+.solution:hover .solution-dd{
+    display: flex;
+}
+
+.use-cases:hover .use-cases-dd{
+    display: flex;
+}
+
+.hero h1{
+    font-size: 60px;
+    font-weight: 700;
+    width: 70%;
+    text-align: center;
+    margin: auto;
+}
+
+.hero p{
+    font-size: 24px;
+    width: 70%;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.container{
+    margin-top: 53px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+    padding: 30px;
+}
+
+.container .content{
+    display: grid;
+    height: 500px;   
+    border-radius:15px;          
+}
+
+.div-1{
+    background-color: #ef8b98;
+    position: relative;
+}
+
+.div-1 .bin{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/cincinnati_cyclones/hero-2112-81f15aa3048afbea87439cb136b2e2dd77151b97ac768b327ed2816f5d29a1cf.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.content div> h2{
+    font-size: 36px;
+    font-weight: 700;
+    padding: 0 30px 0 30px;
+    color: white;
+    position: absolute;
+    bottom: 15px;
+}
+
+.logo{
+    height: 60px;
+}
+
+.png-1{
+    position: absolute;
+    left: 30px;
+    bottom: 70px;
+}
+
+.read{
+    width: 50%;
+    margin: 10px 0 25px 30px;
+}
+
+.read button{
+    padding:  10px 15px;
+    font-weight: 700;
+    border-radius: 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #f3aeb7;
+    opacity: 0.8;
+    transition: .2s;
+}
+
+.read button:hover{
+    opacity: 1;
+}
+
+.bi-chevron-right{
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.div-2 .srv{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/defqon_1/hero-1408-2bb8436e462b3ad69919eecebfcb727626657dfad3726f7fa8d71b4e08a349a6.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.png-2{
+    position: absolute;
+    left: 30px;
+    bottom: 112px;
+}
+
+.div-2{
+    background-color: #e09698;
+    position: relative;
+}
+
+.content p{
+    margin-top: 10px;
+    font-size: 20px;
+    line-height: 30px;
+    padding: 0 27px 0 27px;
+}
+
+.div-3 .mnt{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/nycfc/hero-2112-0beb5f37ce5871ba482a3d4a24773720c48f6feefabbb6bae21c2d272f94ec8a.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.dtn button{
+    background-color: #cfe9ff;
+}
+
+.div-3{
+    background-color: #deefff;  
+     position: relative;
+}
+
+.div-4 .mtn{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/omaha_storm_chasers/hero-1408-fb4472e17be208f73e067a5b80fcaaed78808317148910a05d3c0586960dacc7.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.dnt button{
+    background-color: #b5c1d9;
+}
+
+.div-4{
+    background-color: #94a6c8;
+    position: relative;
+}
+
+.div-5 .apc{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/our_radio_by_mencap/hero-704-5dc9204bc9023622f31a074b2f7789674b1d644a43c43273fbefefd003184def.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.nnp button{
+    background-color: #ffa9e0;
+}
+
+.div-5{
+    background-color: #ff83d2;
+    position: relative;
+}
+
+.div-6 .pdp{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/reading_royals/hero-1408-6b69a55d788773a732ec851f12ab621f62a35578047fc42a962812d3c0a0b99e.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.nut button{
+    background-color: #c7bbdb;
+}
+
+.div-6{
+    background-color: #ae9dcb;
+    position: relative;
+}
+
+.div-7 .atm{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/ryan_jespersen/hero-704-d96e542cdf499c4d192396ce6123f6a27904ab1eaedc0d7e65bb11f6b7bb0cb7.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.png-7{
+    position: absolute;
+    left: 30px;
+    bottom: 112px;
+}
+
+.pta button{
+    background-color: #b7dcd8;
+}
+
+.div-7{
+    background-color: #97cdc6;
+    position: relative;
+}
+
+.div-8 .apm{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/south_carolina_stingrays/hero-2112-a2b87cfad6cd5bc1ecf5007964e47796941b1a937cd3efffa7dbd8d5e239a65d.webp);
+    background-size: cover;
+    position: relative;
+}
+
+.alu button{
+    background-color: #a7baea;
+}
+
+.div-8{
+    background-color: #809ce0;
+    position: relative;
+}
+
+.div-9 .adc{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/tahoe_knight_monsters/hero-2112-42fed2b9479b669a55e72d2f7d866c4372eb74d029ada59e58a6c4304dd4506c.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.cpu button{
+    background-color: #a7cfce;
+}
+
+.div-9{
+    background-color: #80bab8;
+    position: relative;
+}
+
+.div-10 .peak{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/the_bison/hero-1408-e731311ae34e02e85367781c2f2a917f530db59fa809ec8317875cde6296cc83.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.api button{
+    background-color: #fee7b0;
+}
+
+.div-10{
+    background-color: #fedc8d;
+    position: relative;
+}
+
+.div-11 .cow{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/the_infamous_stringdusters/hero-704-4ddbe4f88e333f55da049eb51f405666b81d9454e1ce9288f320c776580db377.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.mix button{
+    background-color: #e5dcd3;
+}
+
+.div-11{
+    background-color: #d9ccc0;
+    position: relative;
+}
+
+.div-12 .cat{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/university_of_nebraska_lincoln/hero-1408-ed8901b5b457559df79c6fd6a0929f2a1f138cd5ce14d9c9fb2c87705a61f7b8.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.mlr button{
+    background-color: #eab6b7;
+}
+
+.div-12{
+    background-color: #e09698;
+    position: relative;
+}
+
+.div-13 .mage{
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    width: 382px;
+    height: 40dvh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.538)), url(https://d23yw4k24ca21h.cloudfront.net/assets/landing_pages/case_studies/yeovil_town/hero-704-0575330986836f21cfc6ebf7e699235882553b7b4b3864932bfd368eb827de1c.jpg);
+    background-size: cover;
+    position: relative;
+}
+.img{
+    
+
+}
+
+.mud button{
+    background-color: #bcd9be;
+}
+
+.div-13{
+    background-color: #9fc8a1;
+    position: relative;
+}
+
+.main{
+    margin-bottom: 100px;
+}
+
+.main h2{
+    font-size: 54px;
+    font-weight: 700;
+    text-align: center;
+    margin: 50px;
+}
+
+.main h2> span{
+    color: #ed1c24;
+}
+
+.main div{
+    width: 75%;
+    height: 50dvh;
+    margin: 20px auto;
+}
+
+.morn{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.php{
+    height: 140px;
+}
+
+.morn div{
+    width: 140px;
+    height: 150px;
+}
+
+footer{
+    margin: auto;
+    width: 70%;
+    justify-content: center;
+}
+
+.src{
+    width: 100px;
+    margin:  auto;
+}
+
+/* .border{
+    width: 1300px;
+    paddi
+} */
+
+.unknow{
+    width: 12%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+
+.fa-facebook-f{
+    height: 20px;
+    color: #ed1c24;
+}
+
+.fa-x-twitter{
+    height: 23px;
+    color: #ed1c24;
+}
+
+.fa-instagram{
+    height: 40px;
+    color: #ed1c24;
+}
+
+.policy{
+    width: 80%;
+    display: flex;
+    list-style-type: none;
+    gap: 24px;
+    margin: 30px auto;
+    padding-left: 50px;
+}
+
+.policy li> a{
+    color: black;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.policy li> a:hover{
+    color: #ed1c24;
+}
+
+footer p{
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
